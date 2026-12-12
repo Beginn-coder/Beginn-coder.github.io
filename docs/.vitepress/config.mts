@@ -22,13 +22,15 @@ export default defineConfig({
           text: 'Projects',
           items: [
             { text: 'Overview', link: '/projects/' },
-            { text: 'Northstar Enterprise Lab', link: '/projects/northstar-lab' }
+            { text: 'Northstar: Blue Team ICS/OT Lab', link: '/projects/northstar-lab' }
+            { text: 'Modular Cybersecurity Engineering Lab', link: '/projects/modular-cybersecurity-lab' }
+            { text: 'AI Security and GRC Engineering', link: '/projects/ai-grc-engineering' }
           ]
          },
          {
           text: 'Additional projects',
           items: [
-            { text: 'AI-Assisted Detection Engineering', link: '/projects/ai-detection-engineering' },
+            { text: 'AI-Assisted Detection Engineering & Incident Response Lab', link: '/projects/ai-detection-engineering' },
             { text: 'Hybrid Network Security & Detection Lab', link: '/projects/hybrid-network-security-and-detection-lab' },
             { text: 'Additional Labs', link: '/projects/additional-labs' }
           ]
