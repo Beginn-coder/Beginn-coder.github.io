@@ -1,3 +1,5 @@
+# AI-assisted-Detection-Engineering-Incident-Response-Lab
+
 ## Objectives
 
 
