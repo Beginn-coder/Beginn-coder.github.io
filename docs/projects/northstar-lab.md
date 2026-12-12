@@ -10,7 +10,7 @@
 
 
 
-Northstar is a planned enterprise-inspired cybersecurity environment that simulates a fictional pharmaceutical manufacturing organization with interconnected IT and operational technology (OT) infrastructure. FILL-one sentence on what it will demonstrate.
+Northstar is a planned enterprise-inspired cybersecurity environment that simulates a fictional pharmaceutical manufacturing organization with interconnected IT and operational technology (OT) infrastructure.
 
 
 
