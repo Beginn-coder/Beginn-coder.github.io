@@ -1,4 +1,4 @@
-# Northstar Enterprises: Enterprise Security Engineering Lab
+# Northstar: Blue Team ICS/OT Security Lab
 
 
 
@@ -10,47 +10,53 @@
 
 
 
-Northstar is a planned enterprise-inspired hybrid security environment for a fictional company. The goal is to simulate security challenges across one environment and to show how several security disciplines work together, from identity and endpoint security to detection, response, and AI-assisted operations.
+Northstar is a planned enterprise-inspired cybersecurity environment that simulates a fictional pharmaceutical manufacturing organization with interconnected IT and operational technology (OT) infrastructure. FILL-one sentence on what it will demonstrate.
 
 
 
-## Planned areas
+## Planned scope
 
 
 
-- Enterprise cloud and hybrid infrastructure
-
-- SIEM operations, detection engineering, and threat hunting
-
-- Identity and access security, Active Directory, and Group Policy
-
-- Endpoint telemetry and investigation, using honeytokens and honeyuser accounts
-
-- Application-layer security and insider-threat investigations
-
-- Threat intelligence and deception technology
-
-- Security orchestration, automation, and incident response
-
-- AI agents for SOC and identity and access management (IAM) workflows
-
-- An internal RAG knowledge hub for AI application security assessment
-
-- AI red-teaming and regression-based security validation with PyRIT
+* A hybrid IT foundation with identity and access security
+* Simulated industrial control, with a PLC and HMI communicating over Modbus TCP
+* IT/OT network segmentation and firewall enforcement
+* Network monitoring and threat detection
+* Endpoint monitoring and hardening
+* Threat intelligence and deception technology
+* Vulnerability assessment and prioritization
+* OT asset inventory
+* Centralized monitoring and investigation in a SIEM
+* Workflow automation and remediation tracking
+* Security metrics and dashboards
 
 
 
 ## Planned technologies
 
+| Layer | Technology | Purpose |
+| :--- | :--- | :--- |
+| Enterprise infrastructure | Azure, Azure Arc, Windows Server, Windows 11, Ubuntu | Hybrid IT foundation |
+| Identity | Active Directory, Entra ID, Group Policy | Identity and access security |
+| PLC | OpenPLC | Simulated industrial control |
+| HMI/SCADA | Scada-LTS or Node-RED (to be selected) | Manufacturing process visualization |
+| Industrial protocol | Modbus TCP | PLC/HMI communication |
+| Network segmentation | pfSense | IT/OT separation and firewall enforcement |
+| Network monitoring | Suricata, Zeek, Wireshark | Threat detection and traffic analysis |
+| Endpoint security | Sysmon, Microsoft Defender | Endpoint monitoring and hardening |
+| Vulnerability management | Greenbone/OpenVAS, NVD, CISA KEV | Vulnerability assessment and prioritization |
+| Asset inventory | NetBox or a structured inventory (to be selected) | OT asset tracking |
+| SIEM | Microsoft Sentinel | Centralized monitoring and investigation |
+| Automation | Azure Logic Apps, Python, PowerShell | Workflow automation |
+| Ticketing | Jira | Remediation tracking |
+| Reporting | Power BI or Grafana (to be selected) | Security metrics and dashboards |
 
-
-Microsoft Sentinel, Microsoft Defender, Azure, Azure Arc, Active Directory, Sysmon, OWASP Juice Shop, PyRIT, and AI agents.
 
 
 
 ## Current progress
 
+Start date: 2027
 
 
-I am currently preparing the infrastructure, starting with the server that will host the OWASP Juice Shop application. No other components have been completed yet.
 
