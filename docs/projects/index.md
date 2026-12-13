@@ -34,7 +34,7 @@ Hands-on security projects covering detection engineering, incident response, an
 
 <p class="project-tech">Proxmox VE, Windows Server, Windows 11, Linux, pfSense, Kali Linux, BloodHound, Nmap, Metasploit, Security Onion, Suricata, Velociraptor, DFIR-IRIS, and Microsoft Azure.</p>
 
-<p class="project-links"><a href="/projects/modular-cybersecurity-engineering-lab.html">Project page</a></p>
+<p class="project-links"><a href="/projects/modular-cybersecurity-lab.html">Project page</a></p>
 
 </div>
 
@@ -48,7 +48,7 @@ Hands-on security projects covering detection engineering, incident response, an
 
 <p class="project-tech-&-frameworks"> Python, Ollama, Microsoft PyRIT, Garak, Promptfoo, LangChain, NIST AI RMF, NIST Cybersecurity Framework, ISO 27001, EU AI Act, and PCI DSS.</p>
 
-<p class="project-links"><a href="/projects/ai-grc-engineering-lab.html">Project page</a></p>
+<p class="project-links"><a href="/projects/ai-grc-engineering.html">Project page</a></p>
 
 </div>
 

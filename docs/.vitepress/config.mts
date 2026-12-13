@@ -22,8 +22,8 @@ export default defineConfig({
           text: 'Projects',
           items: [
             { text: 'Overview', link: '/projects/' },
-            { text: 'Northstar: Blue Team ICS/OT Lab', link: '/projects/northstar-lab' }
-            { text: 'Modular Cybersecurity Engineering Lab', link: '/projects/modular-cybersecurity-lab' }
+            { text: 'Northstar: Blue Team ICS/OT Lab', link: '/projects/northstar-lab' },
+            { text: 'Modular Cybersecurity Engineering Lab', link: '/projects/modular-cybersecurity-lab' },
             { text: 'AI Security and GRC Engineering', link: '/projects/ai-grc-engineering' }
           ]
          },
