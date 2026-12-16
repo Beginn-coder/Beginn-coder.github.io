@@ -34,7 +34,7 @@ Hands-on security projects covering detection engineering, incident response, an
 
 <p class="project-tech">Proxmox VE, Windows Server, Windows 11, Linux, pfSense, Kali Linux, BloodHound, Nmap, Metasploit, Security Onion, Suricata, Velociraptor, DFIR-IRIS, and Microsoft Azure.</p>
 
-<p class="project-links"><a href="/projects/modular-cybersecurity-lab.html">Project page</a></p>
+<p class="project-links"><a href="/projects/modular-cybersecurity-engineering-lab.html">Project page</a></p>
 
 </div>
 
@@ -44,11 +44,11 @@ Hands-on security projects covering detection engineering, incident response, an
 
 <h3>AI Security & GRC Engineering Lab</h3>
 
-<p>An integrated AI security and governance platform combining AI application security, adversarial testing, security engineering, and enterprise governance, risk, and compliance automation.</p>
+<p>A planned project for assessing AI-specific vulnerabilities, translating findings into organizational risk, and demonstrating compliance. Nothing here is a completed implementation.</p>
 
 <p class="project-tech-&-frameworks"> Python, Ollama, Microsoft PyRIT, Garak, Promptfoo, LangChain, NIST AI RMF, NIST Cybersecurity Framework, ISO 27001, EU AI Act, and PCI DSS.</p>
 
-<p class="project-links"><a href="/projects/ai-grc-engineering.html">Project page</a></p>
+<p class="project-links"><a href="/projects/ai-grc-engineering-lab.html">Project page</a></p>
 
 </div>
 
@@ -64,9 +64,9 @@ Hands-on security projects covering detection engineering, incident response, an
 
 <p class="project-status">Security Labs & Research Projects</p>
 
-<h3>Eight hands-on labs</h3>
+<h3>Six hands-on labs</h3>
 
-<p>SOC Automation Lab, SOC Automation Project 2.0, SOAR-EDR Lab, Active Directory Lab, T-Pot Honeypot Lab, Vulnerability Management Lab, AI-Assisted Detection Engineering & Incident Response Lab and Hybrid Network Security & Detection Lab . Each is based on a guided tutorial or learning resource, credited on the page.</p>
+<p>SOC Automation Lab, SOC Automation Project 2.0, SOAR-EDR Lab, Active Directory Lab, T-Pot Honeypot Lab, and Vulnerability Management Lab. Each is based on a guided tutorial or learning resource, credited on the page.</p>
 
 <p class="project-links"><a href="/projects/additional-labs.html">See all eight labs</a><a href="https://github.com/Beginn-coder?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a></p>
 

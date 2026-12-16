@@ -32,7 +32,7 @@ export default defineConfig({
           items: [
             { text: 'AI-Assisted Detection Engineering & Incident Response Lab', link: '/projects/ai-detection-engineering' },
             { text: 'Hybrid Network Security & Detection Lab', link: '/projects/hybrid-network-security-and-detection-lab' },
-            { text: 'Additional Labs', link: '/projects/additional-labs' }
+            { text: 'Guided Tutorial Labs', link: '/projects/additional-labs' }
           ]
          }
         ]

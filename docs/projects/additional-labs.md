@@ -100,36 +100,3 @@ Covers vulnerability scanning, assessment, prioritization, and remediation verif
 
 [View the repository](https://github.com/Beginn-coder/Vulnerability-Management-Demo)
 
-
-
-
-
-## AI-Assisted Detection Engineering & Incident Response Lab
-
-
-
-**Inspiration:** Combines two project concepts highlighted in Mad Hat's 20 God-Tier Cybersecurity Projects That Will Get You Hired video.
-
-
-
-Covers Detection Engineering, Sigma rules, CI/CD pipelines, LLM alert triage, SOAR workflow, and Incident Response
-
-
-
-[View the repository](https://github.com/Beginn-coder/AI-assisted-Detection-Engineering-Incident-Response)
-
-
-
-
-
-
-## Hybrid Network Security & Detection Lab
-
-Combines perimeter firewalling and web application defense labs by **Ronak Mishra**:
-
-* **pfSense Firewall Home Lab:** Configuring pfSense as a perimeter firewall, simulating traffic/flood conditions (such as SYN floods), inspecting logs/captures, and hardening rules.
-* **SafeLine WAF Lab — Detecting and Blocking Web Attacks:** Deploying SafeLine WAF in front of a vulnerable web application (such as DVWA) to detect and block web threats (including SQL injection, XSS, and HTTP flooding).
-
-* **Sources:** Ronak Mishra (`pfSense-Firewall-Home-Lab` and `waf-dvwa-detection-lab` on GitHub)
-
-[View the repository](https://github.com/Beginn-coder/Hybrid-Network-Security-and-Detection-Lab)
