@@ -68,7 +68,7 @@ Hands-on security projects covering detection engineering, incident response, an
 
 <p>SOC Automation Lab, SOC Automation Project 2.0, SOAR-EDR Lab, Active Directory Lab, T-Pot Honeypot Lab, and Vulnerability Management Lab. Each is based on a guided tutorial or learning resource, credited on the page.</p>
 
-<p class="project-links"><a href="/projects/additional-labs.html">See all eight labs</a><a href="https://github.com/Beginn-coder?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a></p>
+<p class="project-links"><a href="/projects/additional-labs.html">See all six labs</a><a href="https://github.com/Beginn-coder?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a></p>
 
 </div>
 
